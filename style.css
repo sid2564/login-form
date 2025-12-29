@@ -1,0 +1,43 @@
+
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    height:600px;
+    background-color: white;
+
+}
+.login{
+    width: 300px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+
+}
+
+h1{
+    text-transform: uppercase;
+    text-align: center;
+}
+input{
+    margin-right: 100px;
+    width:280px;
+    padding:5px;
+}
+button{
+    text-align: center;
+    text-transform: uppercase;
+    background-color: rgb(162, 221, 160);
+    width: 200px;
+    margin-left: 50px;
+    
+    padding: 10px;
+}
+h4{
+    text-align: center;
+}
+a{
+    text-decoration: solid;
+    color: rgb(228, 57, 57);
+}
